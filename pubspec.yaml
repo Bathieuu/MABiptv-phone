@@ -1,0 +1,54 @@
+name: mabiptv
+description: "MABiptv - Lecteur IPTV professionnel avec contrôle parental"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.1.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  
+  # State management
+  provider: ^6.1.1
+  
+  # Video player
+  video_player: ^2.8.1
+  
+  # Network and HTTP
+  http: ^1.1.0
+  dio: ^5.3.2
+  
+  # Local storage
+  shared_preferences: ^2.2.2
+  
+  # File handling
+  file_picker: ^8.0.0
+  path_provider: ^2.1.1
+  
+  # UI and utilities
+  cached_network_image: ^3.3.0
+  permission_handler: ^11.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/logos/
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/logos/mabiptv_logo.png"
+  adaptive_icon_background: "#2A4070"
+  adaptive_icon_foreground: "assets/logos/mabiptv_logo.png"

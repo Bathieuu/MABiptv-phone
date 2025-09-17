@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Couleurs principales MABiptv -->
+    <color name="primary">#6450A1</color>
+    <color name="primary_dark">#5056A1</color>
+    <color name="primary_light">#7F50A1</color>
+    
+    <color name="secondary">#a7d4e4</color>
+    <color name="secondary_dark">#8bc0d2</color>
+    <color name="secondary_light">#bde0ed</color>
+    
+    <color name="tertiary">#2A4070</color>
+    <color name="tertiary_dark">#2A2A70</color>
+    <color name="tertiary_light">#2A5670</color>
+    
+    <!-- Couleurs de base -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gray">#FF888888</color>
+    <color name="gray_light">#FFE0E0E0</color>
+    <color name="gray_dark">#FF424242</color>
+    
+    <!-- Couleur de fond de l'icône -->
+    <color name="ic_launcher_background">#2A4070</color>
+</resources>
