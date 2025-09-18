@@ -5,6 +5,7 @@ import '../providers/playlist_provider.dart';
 import '../screens/channels_screen.dart';
 import '../screens/settings_screen.dart';
 import '../theme/app_theme.dart';
+import '../widgets/background_wrapper.dart';
 
 class MainScreen extends StatefulWidget {
   const MainScreen({super.key});
@@ -59,8 +60,7 @@ class _MainScreenState extends State<MainScreen> with TickerProviderStateMixin {
 
   @override
   Widget build(BuildContext context) {
-    return Container(
-      decoration: AppTheme.backgroundDecoration,
+    return MainBackgroundWrapper(
       child: Scaffold(
         backgroundColor: Colors.transparent,
         appBar: AppBar(
